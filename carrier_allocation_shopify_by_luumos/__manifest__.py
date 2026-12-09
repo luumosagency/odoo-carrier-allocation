@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Carrier Allocation: Shopify Bridge',
-    'version': '18.0.1.0.0',
+    'version': '19.0.1.0.0',
     'category': 'Inventory/Delivery',
     'summary': 'Keeps the shipping method a customer chose at the Shopify '
                'checkout: automatic carrier allocation leaves it alone',

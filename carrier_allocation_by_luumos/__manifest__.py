@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Carrier Allocation by Luumos',
-    'version': '18.0.1.0.0',
+    'version': '19.0.1.0.0',
     'category': 'Inventory/Delivery',
     'summary': 'Pick the delivery method of every outgoing transfer from its '
                'destination country, region, ZIP area, weight and operation type',

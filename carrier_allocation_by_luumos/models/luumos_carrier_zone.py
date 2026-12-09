@@ -4,7 +4,7 @@ import io
 import logging
 import os
 
-from odoo import _, api, fields, models, tools
+from odoo import _, api, fields, models
 from odoo.exceptions import UserError
 
 _logger = logging.getLogger(__name__)
@@ -55,18 +55,14 @@ class LuumosCarrierZone(models.Model):
     note = fields.Char(string='Note')
     active = fields.Boolean(default=True)
 
-    _sql_constraints = [
-        ('match_fields_set',
-         "CHECK ((match_type = 'range' AND zip_from IS NOT NULL AND zip_to IS NOT NULL)"
-         " OR (match_type != 'range' AND zip_pattern IS NOT NULL))",
-         'Set the ZIP / Prefix for Exact and Prefix areas, or both ZIP From '
-         'and ZIP To for a Range.'),
-    ]
+    _match_fields_set = models.Constraint(
+        "CHECK ((match_type = 'range' AND zip_from IS NOT NULL AND zip_to IS NOT NULL)"
+        " OR (match_type != 'range' AND zip_pattern IS NOT NULL))",
+        'Set the ZIP / Prefix for Exact and Prefix areas, or both ZIP From '
+        'and ZIP To for a Range.',
+    )
+    _carrier_country_idx = models.Index('(carrier_id, country_id)')
 
-    def init(self):
-        tools.create_index(
-            self.env.cr, 'luumos_carrier_zone_carrier_country_idx',
-            self._table, ['carrier_id', 'country_id'])
 
     @api.depends('country_id', 'match_type', 'zip_pattern', 'zip_from', 'zip_to')
     def _compute_display_name(self):

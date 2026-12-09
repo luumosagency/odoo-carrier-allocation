@@ -1,6 +1,6 @@
 # Changelog
 
-## 18.0.1.0.0 (unreleased)
+## 19.0.1.0.0 (unreleased)
 
 First public version of Carrier Allocation by Luumos.
 

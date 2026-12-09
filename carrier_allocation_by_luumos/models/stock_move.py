@@ -12,7 +12,7 @@ class StockMove(models.Model):
         pins an empty method.
         """
         vals = super()._get_new_picking_values()
-        order = self.group_id.sale_id[:1]
+        order = self.reference_ids.sale_ids[:1]
         if vals.get('carrier_id') and order.luumos_carrier_locked:
             vals['luumos_carrier_locked'] = True
         return vals
