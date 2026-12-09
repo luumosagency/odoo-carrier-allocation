@@ -19,7 +19,7 @@ class TestZoneImport(CarrierAllocationCase):
             dict({'carrier_id': self.carrier.id}, **vals))
 
     def _file(self, text):
-        return base64.b64encode(text.encode())
+        return base64.b64encode(text.encode()).decode()
 
     def test_bundled_eu_islands(self):
         wizard = self._wizard(source_type='eu_islands')
@@ -73,6 +73,6 @@ class TestZoneImport(CarrierAllocationCase):
 
     def test_windows_encoding(self):
         text = 'country_code,match_type,zip_pattern,note\nFR,prefix,20,Île\n'
-        wizard = self._wizard(file=base64.b64encode(text.encode('cp1252')), source='fr')
+        wizard = self._wizard(file=base64.b64encode(text.encode('cp1252')).decode(), source='fr')
         wizard.action_import()
         self.assertEqual(self.carrier.luumos_carrier_zone_ids.note, 'Île')

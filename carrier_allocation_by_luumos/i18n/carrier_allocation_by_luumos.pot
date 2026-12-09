@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 19.0\n"
+"Project-Id-Version: Odoo Server 20.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 11:22+0000\n"
 "PO-Revision-Date: 2026-12-09 11:22+0000\n"
@@ -14,6 +14,26 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.module.module,description:base.module_carrier_allocation_by_luumos
+msgid ""
+"\n"
+"Picks the delivery method of each outgoing transfer automatically.\n"
+"\n"
+"- Rules live on the delivery methods you already have: countries, states,\n"
+"  ZIP areas, weight range and operation types.\n"
+"- The most specific match wins: ZIP area, then state, then country, then a\n"
+"  method with no destination limit (the catch-all).\n"
+"- ZIP areas per country: exact codes, prefixes or ranges, to serve or to\n"
+"  exclude. Import them from a CSV file, or load the bundled EU islands list.\n"
+"- Order name keywords force a method (for example for one sales channel).\n"
+"- A carrier chosen explicitly can be locked so routing never replaces it.\n"
+"- Splits and backorders are routed again on their own weight.\n"
+"- When nothing matches, the transfer is flagged and the responsible user\n"
+"  gets a To-Do.\n"
+"- Test any address before going live: which method it gets and why.\n"
+msgstr ""
 
 #. module: carrier_allocation_by_luumos
 #. odoo-python
@@ -154,6 +174,11 @@ msgid "Carrier Allocation Failure"
 msgstr ""
 
 #. module: carrier_allocation_by_luumos
+#: model:ir.module.module,shortdesc:base.module_carrier_allocation_by_luumos
+msgid "Carrier Allocation by Luumos"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
 #. odoo-python
 #: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
 msgid "Carrier allocation"
@@ -237,6 +262,7 @@ msgstr ""
 #. module: carrier_allocation_by_luumos
 #. odoo-python
 #: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+#: model:ir.model,name:carrier_allocation_by_luumos.model_delivery_carrier
 #: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__carrier_id
 #: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__carrier_id
 msgid "Delivery Method"
@@ -522,6 +548,13 @@ msgid ""
 msgstr ""
 
 #. module: carrier_allocation_by_luumos
+#: model:ir.module.module,summary:base.module_carrier_allocation_by_luumos
+msgid ""
+"Pick the delivery method of every outgoing transfer from its destination "
+"country, region, ZIP area, weight and operation type"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
 #: model:ir.model.fields.selection,name:carrier_allocation_by_luumos.selection__luumos_carrier_zone__match_type__prefix
 msgid "Prefix"
 msgstr ""
@@ -568,11 +601,6 @@ msgstr ""
 msgid ""
 "Set the ZIP / Prefix for Exact and Prefix areas, or both ZIP From and ZIP To"
 " for a Range."
-msgstr ""
-
-#. module: carrier_allocation_by_luumos
-#: model:ir.model,name:carrier_allocation_by_luumos.model_delivery_carrier
-msgid "Shipping Methods"
 msgstr ""
 
 #. module: carrier_allocation_by_luumos

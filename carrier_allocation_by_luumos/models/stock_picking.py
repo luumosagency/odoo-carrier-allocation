@@ -147,7 +147,7 @@ class StockPicking(models.Model):
         self.ensure_one()
         total = 0.0
         for move in self.move_ids.filtered('product_id'):
-            qty = move.product_uom._compute_quantity(move.product_uom_qty, move.product_id.uom_id)
+            qty = move.uom_id._compute_quantity(move.product_uom_qty, move.product_id.uom_id)
             total += (move.product_id.weight or 0.0) * qty
         return total or self.weight or self.shipping_weight or 0.0
 

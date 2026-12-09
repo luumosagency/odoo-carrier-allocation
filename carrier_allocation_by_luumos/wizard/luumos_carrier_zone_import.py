@@ -1,5 +1,4 @@
 # -*- coding: utf-8 -*-
-import base64
 
 from odoo import _, api, fields, models
 from odoo.exceptions import UserError
@@ -38,7 +37,7 @@ class LuumosCarrierZoneImport(models.TransientModel):
             return text, self.source or default_source
         if not self.file:
             raise UserError(_('Choose a CSV file to import.'))
-        raw = base64.b64decode(self.file)
+        raw = self.file.content
         for encoding in ('utf-8-sig', 'cp1252'):
             try:
                 text = raw.decode(encoding)

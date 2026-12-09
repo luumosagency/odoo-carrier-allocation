@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Carrier Allocation by Luumos',
-    'version': '19.0.1.0.0',
+    'version': '20.0.1.0.0',
     'category': 'Inventory/Delivery',
     'summary': 'Pick the delivery method of every outgoing transfer from its '
                'destination country, region, ZIP area, weight and operation type',
@@ -27,7 +27,7 @@ Picks the delivery method of each outgoing transfer automatically.
     'license': 'LGPL-3',
     'depends': ['stock_delivery'],
     'data': [
-        'security/ir.model.access.csv',
+        'security/ir.access.csv',
         'wizard/luumos_carrier_zone_import_views.xml',
         'wizard/luumos_carrier_routing_test_views.xml',
         'views/delivery_carrier_views.xml',

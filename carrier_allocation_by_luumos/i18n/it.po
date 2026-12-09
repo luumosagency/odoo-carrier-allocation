@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 19.0\n"
+"Project-Id-Version: Odoo Server 20.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 11:22+0000\n"
 "PO-Revision-Date: 2026-12-09 11:22+0000\n"
@@ -15,6 +15,40 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.10.3\n"
+
+#. module: carrier_allocation_by_luumos
+msgid ""
+"\n"
+"Picks the delivery method of each outgoing transfer automatically.\n"
+"\n"
+"- Rules live on the delivery methods you already have: countries, states,\n"
+"  ZIP areas, weight range and operation types.\n"
+"- The most specific match wins: ZIP area, then state, then country, then a\n"
+"  method with no destination limit (the catch-all).\n"
+"- ZIP areas per country: exact codes, prefixes or ranges, to serve or to\n"
+"  exclude. Import them from a CSV file, or load the bundled EU islands list.\n"
+"- Order name keywords force a method (for example for one sales channel).\n"
+"- A carrier chosen explicitly can be locked so routing never replaces it.\n"
+"- Splits and backorders are routed again on their own weight.\n"
+"- When nothing matches, the transfer is flagged and the responsible user\n"
+"  gets a To-Do.\n"
+"- Test any address before going live: which method it gets and why.\n"
+msgstr ""
+"\n"
+"Sceglie automaticamente il metodo di consegna di ogni trasferimento in uscita.\n"
+"\n"
+"- Le regole si trovano sui metodi di consegna che già usi: nazioni, province,\n"
+"  aree CAP, intervallo di peso e tipologie di operazione.\n"
+"- Vince la corrispondenza più precisa: area CAP, poi provincia, poi nazione, poi un\n"
+"  metodo senza limiti di destinazione (il metodo di riserva).\n"
+"- Aree CAP per nazione: codici esatti, prefissi o intervalli, da servire o da\n"
+"  escludere. Importale da un file CSV o carica l'elenco incluso delle isole UE.\n"
+"- Parole chiave nel nome dell'ordine impongono un metodo (ad esempio per un canale di vendita).\n"
+"- Un vettore scelto esplicitamente può essere bloccato, così l'instradamento non lo sostituisce mai.\n"
+"- Consegne parziali e ordini residui vengono instradati di nuovo in base al proprio peso.\n"
+"- Se nulla corrisponde, il trasferimento viene segnalato e l'utente responsabile\n"
+"  riceve un'attività da fare.\n"
+"- Prova qualsiasi indirizzo prima di andare live: quale metodo riceve e perché.\n"
 
 #. module: carrier_allocation_by_luumos
 #. odoo-python
@@ -138,6 +172,10 @@ msgstr "Assegnazione vettore non riuscita"
 #. module: carrier_allocation_by_luumos
 msgid "Carrier Allocation Failure"
 msgstr "Errore di assegnazione vettore"
+
+#. module: carrier_allocation_by_luumos
+msgid "Carrier Allocation by Luumos"
+msgstr "Carrier Allocation by Luumos"
 
 #. module: carrier_allocation_by_luumos
 #. odoo-python
@@ -440,6 +478,10 @@ msgid "Outgoing transfers without a delivery method get the most specific automa
 msgstr "I trasferimenti in uscita senza metodo di consegna ricevono il metodo automatico più preciso che corrisponde a destinazione, peso e tipologia di operazione."
 
 #. module: carrier_allocation_by_luumos
+msgid "Pick the delivery method of every outgoing transfer from its destination country, region, ZIP area, weight and operation type"
+msgstr "Sceglie il metodo di consegna di ogni trasferimento in uscita in base a nazione di destinazione, regione, area CAP, peso e tipologia di operazione"
+
+#. module: carrier_allocation_by_luumos
 msgid "Prefix"
 msgstr "Prefisso"
 
@@ -474,10 +516,6 @@ msgstr "Servi: gli indirizzi in quest'area ricevono per primi questo metodo di c
 #. module: carrier_allocation_by_luumos
 msgid "Set the ZIP / Prefix for Exact and Prefix areas, or both ZIP From and ZIP To for a Range."
 msgstr "Indica CAP / prefisso per le aree esatte e per prefisso, oppure CAP da e CAP a per un intervallo."
-
-#. module: carrier_allocation_by_luumos
-msgid "Shipping Methods"
-msgstr "Metodi di spedizione"
 
 #. module: carrier_allocation_by_luumos
 #. odoo-python

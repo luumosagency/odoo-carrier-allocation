@@ -46,7 +46,7 @@ Need it adapted to your carriers or your fulfiller's rules? See
 
 Each Odoo version has its own branch: [`18.0`](https://github.com/luumosagency/odoo-carrier-allocation/tree/18.0), [`19.0`](https://github.com/luumosagency/odoo-carrier-allocation/tree/19.0) and [`20.0`](https://github.com/luumosagency/odoo-carrier-allocation/tree/20.0). Use the branch that matches your Odoo.
 
-- Odoo 19.0 (Community or Enterprise) with Inventory and Sales
+- Odoo 20.0 (Community or Enterprise) with Inventory and Sales
   (`stock_delivery`)
 
 ## Installation

@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 19.0\n"
+"Project-Id-Version: Odoo Server 20.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 11:22+0000\n"
 "PO-Revision-Date: 2026-12-09 11:22+0000\n"
@@ -17,12 +17,20 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 #. module: carrier_allocation_shopify_by_luumos
+msgid "Carrier Allocation: Shopify Bridge"
+msgstr "Versandzuordnung: Shopify-Brücke"
+
+#. module: carrier_allocation_shopify_by_luumos
 msgid "Display Name"
 msgstr "Anzeigename"
 
 #. module: carrier_allocation_shopify_by_luumos
 msgid "ID"
 msgstr "ID"
+
+#. module: carrier_allocation_shopify_by_luumos
+msgid "Keeps the shipping method a customer chose at the Shopify checkout: automatic carrier allocation leaves it alone"
+msgstr "Behält die Versandart, die ein Kunde im Shopify-Checkout gewählt hat: Die automatische Versandzuordnung lässt sie unverändert"
 
 #. module: carrier_allocation_shopify_by_luumos
 msgid "Shopify Order Queue Line"

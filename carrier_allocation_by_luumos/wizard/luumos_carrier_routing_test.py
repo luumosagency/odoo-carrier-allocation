@@ -1,5 +1,4 @@
 # -*- coding: utf-8 -*-
-import base64
 import csv
 import io
 
@@ -100,7 +99,7 @@ class LuumosCarrierRoutingTest(models.TransientModel):
         if not self.file:
             raise UserError(_('Choose a CSV file with the columns country_code, zip '
                               'and expected_carrier.'))
-        text = base64.b64decode(self.file).decode('utf-8-sig', errors='replace')
+        text = self.file.content.decode('utf-8-sig', errors='replace')
         reader = csv.DictReader(io.StringIO(text))
         header = [h.strip() for h in (reader.fieldnames or [])]
         if not {'country_code', 'zip', 'expected_carrier'} <= set(header):
