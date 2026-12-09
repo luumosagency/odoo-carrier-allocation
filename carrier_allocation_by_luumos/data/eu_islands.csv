@@ -1,0 +1,45 @@
+country_code,match_type,zip_pattern,zip_from,zip_to,kind,note
+ES,prefix,07,,,serve,"Balearic Islands (Mallorca, Menorca, Ibiza, Formentera)"
+ES,prefix,51,,,serve,Ceuta
+ES,prefix,52,,,serve,Melilla
+IT,prefix,07,,,serve,Sardinia - Sassari
+IT,prefix,08,,,serve,Sardinia - Nuoro
+IT,prefix,09,,,serve,Sardinia - Cagliari
+IT,prefix,90,,,serve,Sicily - Palermo
+IT,prefix,91,,,serve,Sicily - Trapani
+IT,prefix,92,,,serve,Sicily - Agrigento
+IT,prefix,93,,,serve,Sicily - Caltanissetta
+IT,prefix,94,,,serve,Sicily - Enna
+IT,prefix,95,,,serve,Sicily - Catania
+IT,prefix,96,,,serve,Sicily - Siracusa
+IT,prefix,97,,,serve,Sicily - Ragusa
+IT,prefix,98,,,serve,Sicily - Messina
+FR,prefix,20,,,serve,Corsica
+FR,exact,17111,,,serve,Ile de Re - Loix
+FR,exact,17410,,,serve,Ile de Re - Saint-Martin-de-Re
+FR,exact,17580,,,serve,Ile de Re - Le Bois-Plage-en-Re
+FR,exact,17590,,,serve,Ile de Re - Ars-en-Re / Saint-Clement-des-Baleines
+FR,exact,17630,,,serve,Ile de Re - La Flotte
+FR,exact,17670,,,serve,Ile de Re - La Couarde-sur-Mer
+FR,exact,17740,,,serve,Ile de Re - Sainte-Marie-de-Re
+FR,exact,17880,,,serve,Ile de Re - Les Portes-en-Re
+FR,exact,17940,,,serve,Ile de Re - Rivedoux-Plage
+DK,prefix,37,,,serve,Bornholm (3700-3790)
+FI,prefix,22,,,serve,Aland Islands
+GR,prefix,70,,,serve,Crete - Heraklion
+GR,prefix,71,,,serve,Crete - Heraklion
+GR,prefix,72,,,serve,Crete - Lasithi
+GR,prefix,81,,,serve,Lesvos
+GR,prefix,82,,,serve,Chios
+GR,prefix,83,,,serve,Samos
+GR,prefix,84,,,serve,Cyclades
+GR,prefix,85,,,serve,Dodecanese / Rhodes
+GR,prefix,49,,,serve,Corfu
+GR,prefix,28,,,serve,Ionian - Kefalonia / Ithaki
+ES,prefix,35,,,serve,Canary Islands - Las Palmas
+ES,prefix,38,,,serve,Canary Islands - Santa Cruz de Tenerife
+PT,prefix,9,,,serve,Madeira (90-93) and Azores (95-99)
+GR,prefix,73,,,serve,Crete - Chania
+GR,prefix,74,,,serve,Crete - Rethymno
+GR,prefix,29,,,serve,Ionian - Zakynthos
+GR,prefix,31,,,serve,Ionian - Lefkada

@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_luumos_carrier_zone_user,luumos.carrier.zone user,model_luumos_carrier_zone,base.group_user,1,0,0,0
+access_luumos_carrier_zone_manager,luumos.carrier.zone manager,model_luumos_carrier_zone,stock.group_stock_manager,1,1,1,1
+access_luumos_carrier_zone_import,luumos.carrier.zone.import,model_luumos_carrier_zone_import,stock.group_stock_manager,1,1,1,1
+access_luumos_carrier_routing_test,luumos.carrier.routing.test,model_luumos_carrier_routing_test,stock.group_stock_user,1,1,1,1

@@ -1,0 +1,34 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * carrier_allocation_by_luumos
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 11:18+0000\n"
+"PO-Revision-Date: 2026-12-09 11:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Language: de_CH\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#. module: carrier_allocation_by_luumos
+msgid "Close"
+msgstr "Schliessen"
+
+#. module: carrier_allocation_by_luumos
+msgid "Exclude"
+msgstr "Ausschliessen"
+
+#. module: carrier_allocation_by_luumos
+msgid "Serve: addresses in this area get this delivery method first. Exclude: this delivery method is never used for them."
+msgstr "Bedienen: Adressen in diesem Gebiet erhalten zuerst diese Versandmethode. Ausschliessen: Diese Versandmethode wird für sie nie verwendet."
+
+#. module: carrier_allocation_by_luumos
+msgid "ZIP areas per country that this method serves or excludes. Once a method has ZIP areas, its ZIP prefixes on the Availability tab are ignored for allocation."
+msgstr "PLZ-Gebiete pro Land, die diese Methode bedient oder ausschliesst. Sobald eine Methode PLZ-Gebiete hat, werden ihre PLZ-Präfixe im Reiter Verfügbarkeit für die Zuordnung ignoriert."
+

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="stock_picking_form_luumos_carrier" model="ir.ui.view">
+        <field name="name">stock.picking.form.luumos.carrier</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="before">
+                <div class="alert alert-warning mb-0" role="alert"
+                     invisible="not luumos_carrier_failed">
+                    <field name="luumos_carrier_failure_reason" readonly="1"/>
+                </div>
+            </xpath>
+            <xpath expr="//page[@name='extra']" position="inside">
+                <group string="Carrier Allocation" name="luumos_carrier">
+                    <field name="luumos_carrier_locked"/>
+                    <field name="luumos_carrier_failed"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="stock_picking_search_luumos_carrier" model="ir.ui.view">
+        <field name="name">stock.picking.search.luumos.carrier</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_internal_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <filter string="Carrier Allocation Failed" name="luumos_carrier_failed"
+                        domain="[('luumos_carrier_failed', '=', True)]"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_luumos_carrier_reallocate" model="ir.actions.server">
+        <field name="name">Route Delivery Method Again</field>
+        <field name="model_id" ref="stock.model_stock_picking"/>
+        <field name="binding_model_id" ref="stock.model_stock_picking"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="state">code</field>
+        <field name="code">action = records.action_luumos_carrier_reallocate()</field>
+        <field name="groups_id" eval="[(4, ref('stock.group_stock_user'))]"/>
+    </record>
+
+    <record id="view_order_form_luumos_carrier" model="ir.ui.view">
+        <field name="name">sale.order.form.luumos.carrier</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='other_information']//group[@name='sale_shipping']" position="inside">
+                <field name="luumos_carrier_locked"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

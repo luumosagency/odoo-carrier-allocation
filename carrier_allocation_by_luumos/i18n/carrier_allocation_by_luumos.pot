@@ -1,0 +1,844 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* carrier_allocation_by_luumos
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 11:18+0000\n"
+"PO-Revision-Date: 2026-12-09 11:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid "%(carrier)s, because the order name contains one of its keywords."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid "%(carrier)s."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_zone_import.py:0
+msgid "%(count)s ZIP areas imported onto %(carrier)s."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid ""
+"%(done)s of %(total)s transfer(s) routed again. Locked, done and cancelled "
+"transfers and receipts were left alone."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid "%(ok)s of %(total)s rows get the expected delivery method."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_zone_import_form
+msgid "<code>country_code</code>: two letters, for example ES"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_zone_import_form
+msgid "<code>kind</code>: serve or exclude (optional, default serve)"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_zone_import_form
+msgid "<code>match_type</code>: exact, prefix or range"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_zone_import_form
+msgid "<code>note</code>: free text (optional)"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_zone_import_form
+msgid "<code>zip_from</code>, <code>zip_to</code>: the bounds (range)"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_zone_import_form
+msgid "<code>zip_pattern</code>: the code or prefix (exact, prefix)"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields.selection,name:carrier_allocation_by_luumos.selection__luumos_carrier_zone_import__source_type__file
+msgid "A CSV file"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields.selection,name:carrier_allocation_by_luumos.selection__luumos_carrier_routing_test__mode__file
+msgid "A file of expected results"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_zone_import_form
+msgid ""
+"A starter list of EU islands and remote territories by ZIP\n"
+"                        prefix: the Balearic and Canary Islands, Ceuta and Melilla,\n"
+"                        Madeira and the Azores, Sardinia, Sicily, Corsica, the Île de\n"
+"                        Ré, Bornholm, the Åland Islands, Crete and the main Greek\n"
+"                        islands. It is not complete: check it against what your\n"
+"                        carrier treats as an island."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__active
+msgid "Active"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid "All %(total)s rows get the expected delivery method."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.delivery_carrier_list_luumos_carrier
+msgid "Automatic"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.delivery_carrier_form_luumos_carrier
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.delivery_carrier_search_luumos_carrier
+msgid "Automatic Allocation"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid "Backorder of %(origin)s."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__file
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__file
+msgid "CSV File"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_zone_import_form
+msgid "Cancel"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.stock_picking_form_luumos_carrier
+msgid "Carrier Allocation"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_stock_picking__luumos_carrier_failed
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.stock_picking_search_luumos_carrier
+msgid "Carrier Allocation Failed"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_stock_picking__luumos_carrier_failure_reason
+msgid "Carrier Allocation Failure"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid "Carrier allocation"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid "Carrier allocation failed: %s"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_zone_import.py:0
+msgid "Choose a CSV file to import."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid ""
+"Choose a CSV file with the columns country_code, zip and expected_carrier."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid "Choose a delivery method"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_routing_test_form
+msgid "Close"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_routing_test_form
+msgid ""
+"Columns <code>country_code</code>, <code>zip</code>,\n"
+"                        <code>expected_carrier</code> (the delivery method's name)\n"
+"                        and optionally <code>weight</code>. Only the rows that get\n"
+"                        another method are listed."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_delivery_carrier__luumos_carrier_keywords
+msgid ""
+"Comma-separated words. A transfer whose sales order name contains one of "
+"them always gets this method, whatever the destination (for example the "
+"prefix of one sales channel)."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__country_id
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__country_id
+msgid "Country"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__create_uid
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__create_uid
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__create_date
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__create_date
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid "Decision"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__carrier_id
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__carrier_id
+msgid "Delivery Method"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_stock_picking__luumos_carrier_locked
+msgid "Delivery Method Locked"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model,name:carrier_allocation_by_luumos.model_luumos_carrier_zone
+msgid "Delivery Method ZIP Area"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid "Delivery method allocated: %(new)s (was %(old)s)."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid "Delivery method allocated: %(new)s."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid "Delivery method changed by hand from %(old)s to %(new)s."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid "Delivery method routed again after a split: %(carrier)s."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid "Delivery method routed again: %(carrier)s."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid "Delivery method set by hand to %(new)s."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__result_html
+msgid "Details"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__display_name
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__display_name
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__source
+msgid ""
+"Every imported entry carries this name. Importing again with the same name "
+"replaces those entries. Defaults to the file name."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields.selection,name:carrier_allocation_by_luumos.selection__luumos_carrier_zone__match_type__exact
+msgid "Exact"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_luumos_carrier_zone__match_type
+msgid ""
+"Exact: the ZIP equals the code. Prefix: the ZIP starts with it. Range: the "
+"ZIP lies between From and To (compared as numbers when all three are digits,"
+" otherwise alphabetically)."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields.selection,name:carrier_allocation_by_luumos.selection__luumos_carrier_zone__kind__exclude
+msgid "Exclude"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid "Expected"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__filename
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__filename
+msgid "Filename"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__order_name
+msgid "Fill in to test the order name keywords too."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid "Got"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__id
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__id
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__id
+msgid "ID"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_zone_import.py:0
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__source_type
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_zone_import_form
+msgid "Import"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+#: model:ir.model,name:carrier_allocation_by_luumos.model_luumos_carrier_zone_import
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.delivery_carrier_form_luumos_carrier
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_zone_import_form
+msgid "Import ZIP Areas"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__kind
+msgid "Kind"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__write_uid
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__write_uid
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__write_date
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__write_date
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/luumos_carrier_zone.py:0
+msgid "Line %(line)s: %(type)s needs zip_pattern."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/luumos_carrier_zone.py:0
+msgid "Line %(line)s: a range needs zip_from and zip_to."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/luumos_carrier_zone.py:0
+msgid "Line %(line)s: kind \"%(value)s\" is not serve or exclude."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/luumos_carrier_zone.py:0
+msgid "Line %(line)s: match type \"%(value)s\" is not exact, prefix or range."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_sale_order__luumos_carrier_locked
+msgid "Lock Delivery Method"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__match_type
+msgid "Match"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_delivery_carrier__luumos_carrier_min_weight
+msgid "Min Weight"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__mode
+msgid "Mode"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid "No delivery method is set to Use for Automatic Allocation yet."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+msgid ""
+"No delivery method matched (country: %(country)s, ZIP: %(zip)s, weight: "
+"%(weight).2f)."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid ""
+"No delivery method matches: the transfer would be flagged and its "
+"responsible user would get a To-Do."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__note
+msgid "Note"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_routing_test_form
+msgid ""
+"Nothing is created or changed: this only shows\n"
+"                    what automatic allocation would choose right now."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_zone_import_form
+msgid "One ZIP area per row. Columns:"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields.selection,name:carrier_allocation_by_luumos.selection__luumos_carrier_routing_test__mode__address
+msgid "One address"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_delivery_carrier__luumos_carrier_picking_type_ids
+msgid ""
+"Only allocate this method on these operation types. Empty: every outgoing "
+"operation type."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__picking_type_id
+msgid "Operation Type"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_delivery_carrier__luumos_carrier_picking_type_ids
+msgid "Operation Types"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__order_name
+msgid "Order Name"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_delivery_carrier__luumos_carrier_keywords
+msgid "Order Name Keywords"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_delivery_carrier__luumos_carrier_auto
+msgid ""
+"Outgoing transfers without a delivery method get the most specific automatic"
+" method that matches their destination, weight and operation type."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields.selection,name:carrier_allocation_by_luumos.selection__luumos_carrier_zone__match_type__prefix
+msgid "Prefix"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields.selection,name:carrier_allocation_by_luumos.selection__luumos_carrier_zone__match_type__range
+msgid "Range"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__replace_existing
+msgid "Replace entries of this source"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__carrier_id
+msgid "Result"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.actions.server,name:carrier_allocation_by_luumos.action_luumos_carrier_reallocate
+msgid "Route Delivery Method Again"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model,name:carrier_allocation_by_luumos.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields.selection,name:carrier_allocation_by_luumos.selection__luumos_carrier_zone__kind__serve
+msgid "Serve"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_luumos_carrier_zone__kind
+msgid ""
+"Serve: addresses in this area get this delivery method first. Exclude: this "
+"delivery method is never used for them."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.constraint,message:carrier_allocation_by_luumos.constraint_luumos_carrier_zone_match_fields_set
+msgid ""
+"Set the ZIP / Prefix for Exact and Prefix areas, or both ZIP From and ZIP To"
+" for a Range."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model,name:carrier_allocation_by_luumos.model_delivery_carrier
+msgid "Shipping Methods"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_zone_import.py:0
+msgid "Skipped unknown country codes: %s."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__source
+msgid "Source"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone_import__source
+msgid "Source Name"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__state_id
+msgid "State"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model,name:carrier_allocation_by_luumos.model_stock_move
+msgid "Stock Move"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_routing_test_form
+msgid "Test"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+#: model:ir.actions.act_window,name:carrier_allocation_by_luumos.action_luumos_carrier_routing_test
+#: model:ir.model,name:carrier_allocation_by_luumos.model_luumos_carrier_routing_test
+#: model:ir.ui.menu,name:carrier_allocation_by_luumos.menu_luumos_carrier_routing_test
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.luumos_carrier_routing_test_form
+msgid "Test Carrier Routing"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.delivery_carrier_form_luumos_carrier
+msgid "Test Routing"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__tested
+msgid "Tested"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields.selection,name:carrier_allocation_by_luumos.selection__luumos_carrier_zone_import__source_type__eu_islands
+msgid "The EU islands list (bundled)"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_sale_order__luumos_carrier_locked
+msgid ""
+"The delivery method of this order was chosen on purpose (for example by the "
+"customer at checkout). Its deliveries keep it: automatic carrier allocation "
+"leaves them alone."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_stock_picking__luumos_carrier_locked
+msgid ""
+"The delivery method was chosen on purpose (for example by the customer at "
+"checkout). Automatic allocation never changes it, also not on a split or "
+"backorder."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/luumos_carrier_zone.py:0
+msgid "The file has no %(columns)s column. Expected columns: %(expected)s."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_zone_import.py:0
+msgid "The file has no ZIP areas to import."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_zone_import.py:0
+msgid "The file is neither UTF-8 nor Windows-1252 text."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid ""
+"The file needs the columns country_code, zip and expected_carrier (and "
+"optionally weight)."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_delivery_carrier__luumos_carrier_min_weight
+msgid "The method is not used below this weight. 0: no minimum."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model,name:carrier_allocation_by_luumos.model_stock_picking
+msgid "Transfer"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_delivery_carrier__luumos_carrier_auto
+msgid "Use for Automatic Allocation"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_luumos_carrier_zone__zip_pattern
+msgid "Used by Exact and Prefix."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_luumos_carrier_zone__zip_from
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_luumos_carrier_zone__zip_to
+msgid "Used by Range."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.delivery_carrier_form_luumos_carrier
+msgid ""
+"Uses the destination countries, states, ZIP prefixes\n"
+"                                and weight limits of the Availability tab, plus the ZIP\n"
+"                                areas below. The most specific match wins: ZIP area,\n"
+"                                then state, then country, then a method with no\n"
+"                                destination limit."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__weight
+msgid "Weight"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_luumos_carrier_zone__source
+msgid ""
+"Where the entry comes from, for example the name of the file it was imported"
+" from. A new import replaces the entries of the same source."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_routing_test__zip
+msgid "ZIP"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__zip_pattern
+msgid "ZIP / Prefix"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_delivery_carrier__luumos_carrier_zone_count
+msgid "ZIP Area Count"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_delivery_carrier__luumos_carrier_zone_ids
+msgid "ZIP Areas"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__zip_from
+msgid "ZIP From"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,field_description:carrier_allocation_by_luumos.field_luumos_carrier_zone__zip_to
+msgid "ZIP To"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_zone_import.py:0
+msgid "ZIP areas"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model:ir.model.fields,help:carrier_allocation_by_luumos.field_delivery_carrier__luumos_carrier_zone_ids
+msgid ""
+"ZIP areas per country that this method serves or excludes. Once a method has"
+" ZIP areas, its ZIP prefixes on the Availability tab are ignored for "
+"allocation."
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "ZIP does not match its ZIP prefixes"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "ZIP excluded by one of its ZIP areas"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "above its maximum weight of %s"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "below its minimum weight of %s"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "does not serve this country"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "does not serve this country or ZIP"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#: model_terms:ir.ui.view,arch_db:carrier_allocation_by_luumos.delivery_carrier_form_luumos_carrier
+msgid "e.g. WEB-, AMZ"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "limited to other states"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "matches as the method with no destination limit"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "matches by ZIP area"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "matches by country"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "matches by state"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/stock_picking.py:0
+#: code:addons/carrier_allocation_by_luumos/wizard/luumos_carrier_routing_test.py:0
+msgid "none"
+msgstr ""
+
+#. module: carrier_allocation_by_luumos
+#. odoo-python
+#: code:addons/carrier_allocation_by_luumos/models/delivery_carrier.py:0
+msgid "not used on operation type %s"
+msgstr ""
